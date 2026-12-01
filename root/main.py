@@ -3,31 +3,114 @@ import random
 import math
 import matplotlib.pyplot as plt
 import csv
+import json
 
-days = []
-populations = []
-sicks = []
-deads = []
-healeds = []
-healthys = []
-# Open the sample using the column names from its header.
-with open("data.csv", newline="", encoding="utf-8") as file:
-    # Convert both values before adding them to the graph data.
-    for row in csv.DictReader(file):
-        days.append(int(row["day"]))
-        populations.append(int(row["population"]))
-        sicks.append(int(row["sick"]))
-        deads.append(int(row["dead"]))
-        healeds.append(int(row["healed"]))
-        healthys.append(int(row["healthy"]))
+class Movement:
+    """Store a position and velocity for one moving object."""
 
-plt.plot(sicks)
-plt.plot(deads)
-plt.plot(healeds)
-plt.plot(healthys)
-plt.xlabel("Day")
-plt.ylabel("Population")
-plt.show()
+    def __init__(self, position: pygame.Vector2,
+                 velocity: pygame.Vector2) -> None:
+        """Create independent vectors for this component."""
+        self.position = pygame.Vector2(position)
+        self.velocity = pygame.Vector2(velocity)
+
+    def move(self, delta: float) -> None:
+        """Advance the position by the given elapsed time in seconds."""
+        self.position += self.velocity * delta
+
+
+movement = Movement(pygame.Vector2(100, 300), pygame.Vector2(60, 0))
+
+def movement_to_data(movement: Movement) -> dict:
+    """Convert a movement component to JSON-compatible data."""
+    return {
+        "position": list(movement.position),
+        "velocity": list(movement.velocity),
+    }
+
+def movement_from_data(data: dict) -> Movement:
+    """Rebuild a movement component from saved coordinates."""
+    return Movement(
+        pygame.Vector2(data["position"]),
+        pygame.Vector2(data["velocity"]),
+    )
+
+original = Movement(pygame.Vector2(100, 300), pygame.Vector2(60, -20))
+while True:
+    n = int(input("""Which Save File Should Be Used
+    1 | 2 | 3:\n"""))
+    if n >= 4:
+        print("Invalid Number")
+    else:
+        break
+
+def save_game(filename="save" + str(n) + ".json"):
+    data = {
+        "calendar": {
+            "day": calendar.day,
+            "seconds": calendar.seconds,
+        },
+        "simulation": {
+            "seconds": simulation.seconds,
+            "updates": simulation.updates,
+            "fast": simulation.fast,
+            "days": simulation.days,
+            "populations": simulation.populations,
+            "sicks": simulation.sicks,
+            "deads": simulation.deads,
+            "healeds": simulation.healeds,
+            "healthys": simulation.healthys,
+        },
+        "circles": [
+            {
+                "x": circle.x,
+                "y": circle.y,
+                "velocity_x": circle.velocity_x,
+                "velocity_y": circle.velocity_y,
+                "dead": circle.dead,
+                "infected": circle.infected,
+                "immune": circle.immune,
+                "recovered": circle.recovered,
+            }
+            for circle in circles
+        ],
+    }
+
+    with open(filename, "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=2)
+
+
+def load_game(filename="save" + str(n) + ".json"):
+    global circles
+
+    with open(filename, "r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    calendar.day = data["calendar"]["day"]
+    calendar.seconds = data["calendar"]["seconds"]
+
+    saved_simulation = data["simulation"]
+    simulation.seconds = saved_simulation["seconds"]
+    simulation.updates = saved_simulation["updates"]
+    simulation.fast = saved_simulation["fast"]
+
+    for name in ("days", "populations", "sicks", "deads", "healeds", "healthys"):
+        setattr(simulation, name, saved_simulation[name])
+
+        circles = [
+            Circle(
+                item["x"],
+                item["y"],
+                item["velocity_x"],
+                item["velocity_y"],
+                item["dead"],
+                item["infected"],
+                item["immune"],
+                item["recovered"],
+            )
+            for item in data["circles"]
+        ]
+
 
 class Simulation:
     def __init__(self) -> None:
@@ -36,6 +119,33 @@ class Simulation:
         self.updates = 0
         self.fast = False
         self.seconds = 0.0
+        self.days = []
+        self.populations = []
+        self.sicks = []
+        self.deads = []
+        self.healeds = []
+        self.healthys = []
+
+
+    def data_write(self):
+        with open("data.csv", "w", newline="") as file:
+            writer = csv.writer(file)
+            writer.writerow(["day", "population", "sick", "dead", "healed", "healthy"])
+            writer.writerows(zip(
+                self.days, self.populations, self.sicks,
+                self.deads, self.healeds, self.healthys
+            ))
+
+    def data_show(self):
+        plt.plot(self.days, self.populations, label = "population", color = "black")
+        plt.plot(self.days, self.sicks, label = "sick", color = "green")
+        plt.plot(self.days, self.deads, label = "dead", color = "grey")
+        plt.plot(self.days, self.healeds, label = "recovered", color = "blue")
+        plt.plot(self.days, self.healthys, label = "healthy", color = "skyblue")
+        plt.xlabel("Day")
+        plt.ylabel("Population")
+        plt.show()
+
 
 simulation = Simulation()
 
@@ -45,10 +155,13 @@ class Calendar:
         self.day = 0
         self.seconds = 0.0
 
+
 calendar = Calendar()
 
+
 class Circle:
-    def __init__(self, x: float, y: int, velocity_x: float, velocity_y: float, dead: bool, infected: bool, immune: bool, recovered: bool) -> None:
+    def __init__(self, x: float, y: int, velocity_x: float, velocity_y: float, dead: bool, infected: bool, immune: bool,
+                 recovered: bool) -> None:
         """Set the starting values for this circle."""
         self.x = x
         self.y = y
@@ -99,9 +212,9 @@ circles = []
 for index in range(population):
     sick = random.random()
     immune = random.random()
-    if sick < 0.05:
+    if sick < 0.01:
         circle = Circle(random.randint(8, 792), random.randint(8, 592), random.randint(-60, 60), random.randint(-60, 60), False, True, False, False)
-    elif immune < 0.05:
+    elif immune < 0.01:
         circle = Circle(random.randint(8, 792), random.randint(8, 592), random.randint(-60, 60), random.randint(-60, 60), False, False, True, False)
     else:
         circle = Circle(random.randint(8, 792), random.randint(8, 592), random.randint(-60, 60), random.randint(-60, 60), False, False, False, False)
@@ -121,6 +234,44 @@ def run_sim():
                 print("paused")
             if event.key == pygame.K_q:
                 running = False
+            if event.key == pygame.K_d:
+                was_paused = simulation.paused
+                simulation.paused = True
+                try:
+                    simulation.data_show()  # plt.show(block=True)
+                finally:
+                    simulation.paused = was_paused
+                    clock.tick(60)
+                return
+            if event.key == pygame.K_s:
+                save_game()
+                print("Game saved")
+            if event.key == pygame.K_l:
+                save = int(input("""Which File Would You Like To Load?
+                1 | 2 | 3\n"""))
+                if save == 1:
+                    try:
+                        save_game()
+                        load_game("save1.json")
+                        print("Game loaded")
+                    except FileNotFoundError:
+                        print("No save file found")
+                elif save == 2:
+                    try:
+                        save_game()
+                        load_game("save2.json")
+                        print("Game loaded")
+                    except FileNotFoundError:
+                        print("No save file found")
+                elif save == 3:
+                    try:
+                        save_game()
+                        load_game("save3.json")
+                        print("Game loaded")
+                    except FileNotFoundError:
+                        print("No save file found")
+                else:
+                    print("Invalid Input")
         if event.type == pygame.MOUSEBUTTONDOWN:
             if event.button == 1:
                 print(event.pos)
@@ -143,6 +294,8 @@ def run_sim():
         simulation.seconds += delta * multiplier
         calendar.seconds += delta * multiplier
         pygame.display.set_caption(f"{simulation.seconds:.1f} seconds")
+        # Update the position before drawing.
+        movement.move(delta)
         # Count every completed day and carry over the unused time.
         while calendar.seconds >= 5:
             calendar.seconds -= 5
@@ -226,6 +379,17 @@ def run_sim():
                 color = "skyblue"
                 healthy.add(circle)
             pygame.draw.circle(screen, color, (circle.x, circle.y), 10)
+        if not simulation.days or simulation.days[-1] != calendar.day:
+            simulation.days.append(calendar.day)
+            simulation.populations.append(sum(not circle.dead for circle in circles))
+            simulation.sicks.append(sum(circle.infected for circle in circles))
+            simulation.deads.append(sum(circle.dead for circle in circles))
+            simulation.healeds.append(sum(circle.recovered for circle in circles))
+            simulation.healthys.append(sum(
+                not circle.infected and not circle.dead and not circle.recovered
+                for circle in circles
+            ))
+            simulation.data_write()
 
 # Prepare Pygame and create the drawing surface.
 # Initialize Pygame before creating the window or using its modules.
@@ -252,6 +416,5 @@ while running:
     pygame.display.flip()
     clock.tick(60)  # Limit the loop to 60 frames per second.
 
-
-
+save_game()
 pygame.quit()
