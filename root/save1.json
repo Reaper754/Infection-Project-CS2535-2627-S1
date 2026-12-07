@@ -1,0 +1,1061 @@
+{
+  "calendar": {
+    "day": 5,
+    "seconds": 3.4609999999999874
+  },
+  "simulation": {
+    "seconds": 28.46099999999965,
+    "updates": 867,
+    "fast": false,
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "populations": [
+      100,
+      94,
+      88,
+      80,
+      77,
+      69
+    ],
+    "sicks": [
+      1,
+      67,
+      72,
+      62,
+      56,
+      41
+    ],
+    "deads": [
+      0,
+      6,
+      12,
+      20,
+      23,
+      31
+    ],
+    "healeds": [
+      0,
+      7,
+      13,
+      18,
+      21,
+      28
+    ],
+    "healthys": [
+      99,
+      20,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  "circles": [
+    {
+      "x": 513.1499999999972,
+      "y": 363.118000000008,
+      "velocity_x": 29,
+      "velocity_y": -34,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 337.4679999999986,
+      "y": 528.2679999999923,
+      "velocity_x": 58,
+      "velocity_y": -11,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 614.2750000000063,
+      "y": 346.37499999998965,
+      "velocity_x": 35,
+      "velocity_y": -9,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 514.331999999998,
+      "y": 185.60999999999862,
+      "velocity_x": 59,
+      "velocity_y": 17,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 482.8360000000155,
+      "y": 126.54400000000025,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 331.60400000000146,
+      "y": 497.55999999999204,
+      "velocity_x": 41,
+      "velocity_y": -20,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 690.046000000006,
+      "y": 508.16200000000237,
+      "velocity_x": -27,
+      "velocity_y": 42,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 72.05399999999995,
+      "y": 470.19999999999993,
+      "velocity_x": 19,
+      "velocity_y": 52,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 725.5480000000011,
+      "y": 204.24999999999704,
+      "velocity_x": -41,
+      "velocity_y": -22,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 253.17399999999893,
+      "y": 245.58800000000036,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 423.01000000000755,
+      "y": 251.56999999999647,
+      "velocity_x": 13,
+      "velocity_y": 17,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 681.7300000000096,
+      "y": 402.0879999999961,
+      "velocity_x": -6,
+      "velocity_y": 34,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 677.0,
+      "y": 415.6309999999982,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 127.19800000000407,
+      "y": 138.27499999999813,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 677.7759999999957,
+      "y": 205.5520000000004,
+      "velocity_x": -48,
+      "velocity_y": 48,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 739.1299999999933,
+      "y": 277.37599999999253,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 31.504999999998816,
+      "y": 581.4999999999998,
+      "velocity_x": -29,
+      "velocity_y": -17,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 739.5949999999965,
+      "y": 249.36799999998757,
+      "velocity_x": 41,
+      "velocity_y": -24,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 63.22700000000008,
+      "y": 332.84800000000035,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 766.2400000000018,
+      "y": 118.99700000000018,
+      "velocity_x": 46,
+      "velocity_y": 23,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 700.1999999999958,
+      "y": 456.49999999999903,
+      "velocity_x": 58,
+      "velocity_y": 4,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 690.4779999999957,
+      "y": 560.4109999999993,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 530.5399999999925,
+      "y": 230.17099999999994,
+      "velocity_x": 17,
+      "velocity_y": -27,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 84.87200000000837,
+      "y": 42.73199999999996,
+      "velocity_x": -19,
+      "velocity_y": 49,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 486.77400000001336,
+      "y": 194.50000000000378,
+      "velocity_x": 9,
+      "velocity_y": 4,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 617.829999999989,
+      "y": 401.37500000001904,
+      "velocity_x": -9,
+      "velocity_y": 7,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 559.5060000000003,
+      "y": 60.31999999999999,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 351.3280000000026,
+      "y": 512.6000000000066,
+      "velocity_x": 39,
+      "velocity_y": 35,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 448.5500000000025,
+      "y": 78.26399999999998,
+      "velocity_x": 49,
+      "velocity_y": 56,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 53.44000000000199,
+      "y": 310.2500000000025,
+      "velocity_x": -48,
+      "velocity_y": -14,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 639.1640000000039,
+      "y": 393.7319999999998,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 420.31599999999486,
+      "y": 108.43199999999901,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 753.2580000000263,
+      "y": 529.5000000000183,
+      "velocity_x": 3,
+      "velocity_y": -4,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 615.0000000000009,
+      "y": 448.94000000000085,
+      "velocity_x": -50,
+      "velocity_y": -60,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 676.6860000000058,
+      "y": 54.11000000000004,
+      "velocity_x": -53,
+      "velocity_y": 55,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 185.8720000000048,
+      "y": 223.77500000000046,
+      "velocity_x": -58,
+      "velocity_y": -57,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 433.118999999999,
+      "y": 517.0719999999945,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 149.9479999999998,
+      "y": 410.3600000000035,
+      "velocity_x": 59,
+      "velocity_y": -40,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 351.2100000000045,
+      "y": 337.2279999999985,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 707.1999999999892,
+      "y": 288.0000000000114,
+      "velocity_x": 40,
+      "velocity_y": -16,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 789.3749999999949,
+      "y": 342.71300000000025,
+      "velocity_x": 43,
+      "velocity_y": 47,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 35.717999999999975,
+      "y": 402.8919999999981,
+      "velocity_x": 11,
+      "velocity_y": 58,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 16.164,
+      "y": 35.375000000004334,
+      "velocity_x": 23,
+      "velocity_y": -17,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 189.9780000000046,
+      "y": 548.0209999999989,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 553.3350000000064,
+      "y": 303.4250000000019,
+      "velocity_x": -13,
+      "velocity_y": 25,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 118.74200000000539,
+      "y": 536.3499999999993,
+      "velocity_x": -3,
+      "velocity_y": -37,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 244.63,
+      "y": 82.37500000000024,
+      "velocity_x": 55,
+      "velocity_y": -1,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 596.3049999999993,
+      "y": 471.77499999999884,
+      "velocity_x": 27,
+      "velocity_y": 47,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 269.560000000002,
+      "y": 345.42100000000147,
+      "velocity_x": 21,
+      "velocity_y": 41,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 171.92599999999987,
+      "y": 75.61200000000008,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 120.80999999999997,
+      "y": 260.87500000000153,
+      "velocity_x": 35,
+      "velocity_y": 11,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 363.0,
+      "y": 384.3850000000008,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 291.08799999999974,
+      "y": 322.4600000000028,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 716.8800000000007,
+      "y": 180.28400000000357,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 681.225,
+      "y": 496.8149999999966,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 454.0289999999988,
+      "y": 246.98700000000022,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 775.4900000000016,
+      "y": 244.87499999999113,
+      "velocity_x": 22,
+      "velocity_y": -13,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 297.6399999999995,
+      "y": 485.0,
+      "velocity_x": -44,
+      "velocity_y": 0,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 548.0900000000001,
+      "y": 406.07999999999896,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 652.807999999999,
+      "y": 564.1279999999988,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 616.5149999999963,
+      "y": 64.06,
+      "velocity_x": 31,
+      "velocity_y": 5,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 301.38000000000017,
+      "y": 110.82599999999998,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 658.5579999999941,
+      "y": 109.54999999999981,
+      "velocity_x": -57,
+      "velocity_y": 22,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 505.7200000000002,
+      "y": 423.1339999999953,
+      "velocity_x": -23,
+      "velocity_y": 34,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 216.63999999999672,
+      "y": 389.299999999999,
+      "velocity_x": -24,
+      "velocity_y": -30,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 223.85000000000005,
+      "y": 197.01500000000064,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 542.6349999999891,
+      "y": 465.25000000001535,
+      "velocity_x": -9,
+      "velocity_y": 10,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 167.6960000000001,
+      "y": 311.9949999999989,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 399.9089999999991,
+      "y": 129.68799999999814,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 243.8559999999997,
+      "y": 349.5360000000002,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 458.52600000000564,
+      "y": 367.3190000000004,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 315.9679999999962,
+      "y": 430.21199999999953,
+      "velocity_x": -52,
+      "velocity_y": 52,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 674.9560000000039,
+      "y": 579.0120000000003,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 694.9139999999815,
+      "y": 344.26400000000024,
+      "velocity_x": -1,
+      "velocity_y": 47,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 741.9999999999982,
+      "y": 469.7239999999996,
+      "velocity_x": -48,
+      "velocity_y": -36,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 404.0,
+      "y": 533.7140000000014,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 599.8800000000012,
+      "y": 404.1100000000015,
+      "velocity_x": -35,
+      "velocity_y": -58,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 471.3399999999986,
+      "y": 60.49999999999804,
+      "velocity_x": 33,
+      "velocity_y": -12,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 320.8599999999984,
+      "y": 78.43199999999997,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 125.45200000000034,
+      "y": 71.3750000000061,
+      "velocity_x": 54,
+      "velocity_y": -17,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 790.0,
+      "y": 465.67000000000144,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 468.2500000000101,
+      "y": 242.99999999999375,
+      "velocity_x": -55,
+      "velocity_y": 8,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 18.892000000000003,
+      "y": 65.75000000000392,
+      "velocity_x": 19,
+      "velocity_y": -10,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 377.8180000000027,
+      "y": 243.12500000000605,
+      "velocity_x": -51,
+      "velocity_y": -3,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 262.25599999999673,
+      "y": 164.0170000000001,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 513.7599999999993,
+      "y": 410.87500000000244,
+      "velocity_x": -60,
+      "velocity_y": 27,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 411.8099999999981,
+      "y": 293.8800000000024,
+      "velocity_x": -59,
+      "velocity_y": -55,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 46.04000000000276,
+      "y": 85.53599999999892,
+      "velocity_x": -28,
+      "velocity_y": -41,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 200.85500000001178,
+      "y": 512.015,
+      "velocity_x": -47,
+      "velocity_y": -45,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 222.2020000000013,
+      "y": 497.6200000000003,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 759.6839999999984,
+      "y": 201.9499999999959,
+      "velocity_x": -26,
+      "velocity_y": -50,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 118.0000000000005,
+      "y": 285.5000000000054,
+      "velocity_x": 16,
+      "velocity_y": 12,
+      "dead": false,
+      "infected": true,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 636.1,
+      "y": 500.4340000000017,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 502.3819999999909,
+      "y": 341.3119999999906,
+      "velocity_x": -31,
+      "velocity_y": -24,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 269.19999999999953,
+      "y": 100.78000000000013,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 447.8400000000114,
+      "y": 461.66399999999896,
+      "velocity_x": -47,
+      "velocity_y": -52,
+      "dead": false,
+      "infected": false,
+      "immune": false,
+      "recovered": true
+    },
+    {
+      "x": 253.8989999999937,
+      "y": 544.0399999999983,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 102.03999999999795,
+      "y": 358.8999999999978,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 720.0069999999961,
+      "y": 48.83599999999987,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    },
+    {
+      "x": 656.4099999999983,
+      "y": 288.3599999999993,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "dead": true,
+      "infected": false,
+      "immune": false,
+      "recovered": false
+    }
+  ]
+}
